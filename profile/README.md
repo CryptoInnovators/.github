@@ -16,4 +16,4 @@ Reference shelf:
 - [talise-frontend](https://github.com/CryptoInnovators/talise-frontend): web client and API for a gasless dollar account on Sui that sends by name. TypeScript.
 - [smindex](https://github.com/CryptoInnovators/smindex): smart money index for onchain perps, scored from the top Hyperliquid wallets. Python.
 
-Built by [Kamal](https://github.com/kamalbuilds).
+Maintained by [Kamal](https://github.com/kamalbuilds).
